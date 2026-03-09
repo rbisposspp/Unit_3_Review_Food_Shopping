@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unit 3 - Food and Shopping | Interactive Practice</title>
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <div class="esl-page-shell">
+    <header class="esl-header">
+      <div class="esl-header-copy">
+        <p class="esl-eyebrow">Unit 3 Review</p>
+        <h1>Food and Shopping Interactive Practice</h1>
+        <p class="esl-subtitle">A1 • ESA • Live class support and review</p>
+      </div>
+      <div class="esl-header-meta" aria-label="Session goals">
+        <p><strong>Focus:</strong> food, shopping, articles, question formation</p>
+        <p><strong>Flow:</strong> Listening -> Reading -> Grammar -> Speaking -> Writing</p>
+      </div>
+    </header>
+
+    <main class="esl-main">
+      <section class="esl-overview-card" aria-labelledby="overview-title">
+        <div>
+          <h2 id="overview-title">How to use this page</h2>
+          <p>Move through the six activities in order. Use Check, Reset, Next, and Show model when available.</p>
+        </div>
+        <div class="esl-overview-badges">
+          <span class="esl-badge">Offline ready</span>
+          <span class="esl-badge">Teacher-led audio</span>
+          <span class="esl-badge">Mobile friendly</span>
+        </div>
+      </section>
+
+      <nav class="session-progress" aria-label="Activity progress">
+        <span class="progress-dot" data-activity="act-1" aria-label="Activity 1 progress"></span>
+        <span class="progress-dot" data-activity="act-2" aria-label="Activity 2 progress"></span>
+        <span class="progress-dot" data-activity="act-3" aria-label="Activity 3 progress"></span>
+        <span class="progress-dot" data-activity="act-4" aria-label="Activity 4 progress"></span>
+        <span class="progress-dot" data-activity="act-5" aria-label="Activity 5 progress"></span>
+        <span class="progress-dot" data-activity="act-6" aria-label="Activity 6 progress"></span>
+      </nav>
+
+      <div class="teacher-bridge-note" role="note" aria-label="Teacher-led activity reminder">
+        <strong>Teacher-led reminder:</strong> After Activity 4, pause for Exercise 3 conversation practice outside the page before moving into speaking support.
+      </div>
+      <div class="tab-bar" role="tablist" aria-label="Interactive activities">
+        <button id="tab-act-1" class="tab-btn active" data-tab="act-1" role="tab" aria-selected="true" aria-controls="act-1">1. Listening</button>
+        <button id="tab-act-2" class="tab-btn" data-tab="act-2" role="tab" aria-selected="false" aria-controls="act-2">2. Reading</button>
+        <button id="tab-act-3" class="tab-btn" data-tab="act-3" role="tab" aria-selected="false" aria-controls="act-3">3. Articles</button>
+        <button id="tab-act-4" class="tab-btn" data-tab="act-4" role="tab" aria-selected="false" aria-controls="act-4">4. Questions</button>
+        <button id="tab-act-5" class="tab-btn" data-tab="act-5" role="tab" aria-selected="false" aria-controls="act-5">5. Speaking</button>
+        <button id="tab-act-6" class="tab-btn" data-tab="act-6" role="tab" aria-selected="false" aria-controls="act-6">6. Writing</button>
+      </div>
+
+      <section class="tab-content active" id="act-1" role="tabpanel" aria-labelledby="tab-act-1">
+        <div class="activity-shell" data-activity-id="act-1"></div>
+      </section>
+      <section class="tab-content" id="act-2" role="tabpanel" aria-labelledby="tab-act-2">
+        <div class="activity-shell" data-activity-id="act-2"></div>
+      </section>
+      <section class="tab-content" id="act-3" role="tabpanel" aria-labelledby="tab-act-3">
+        <div class="activity-shell" data-activity-id="act-3"></div>
+      </section>
+      <section class="tab-content" id="act-4" role="tabpanel" aria-labelledby="tab-act-4">
+        <div class="activity-shell" data-activity-id="act-4"></div>
+      </section>
+      <section class="tab-content" id="act-5" role="tabpanel" aria-labelledby="tab-act-5">
+        <div class="activity-shell" data-activity-id="act-5"></div>
+      </section>
+      <section class="tab-content" id="act-6" role="tabpanel" aria-labelledby="tab-act-6">
+        <div class="activity-shell" data-activity-id="act-6"></div>
+      </section>
+      <section id="final-result" class="final-result hidden" aria-labelledby="final-title">
+        <h2 id="final-title">All activities complete</h2>
+        <p class="total-score">Total score: <strong id="score-display">0 / 0</strong></p>
+        <p class="motivation-message" id="motivation-msg">Keep going.</p>
+        <button id="retry-btn" class="esl-btn esl-btn-primary" aria-label="Retry all activities">Try Again</button>
+      </section>
+    </main>
+  </div>
+  <script defer src="app.js"></script>
+</body>
+</html>
